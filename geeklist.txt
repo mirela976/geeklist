@@ -1,0 +1,4 @@
+001|attack on titan|Anime|1|Quero assistir
+002|naruto|Anime|30|Assistindo
+003|stranger things|Série|2|Assistindo
+004|the walking dead|Série|96|Concluído
